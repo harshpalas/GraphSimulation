@@ -91,6 +91,7 @@ Graph Simulation Visualizer is an interactive web application for visualizing an
 
 3. **Explore:**
    - Click on any algorithm icon to start 
+    if you want to include any more algorithm please contribute
 
 ---
 
