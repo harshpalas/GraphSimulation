@@ -90,7 +90,7 @@ Graph Simulation Visualizer is an interactive web application for visualizing an
    - No server or build step required.
 
 3. **Explore:**
-   - Click on any algorithm icon to start visualizing and learning!
+   - Click on any algorithm icon to start 
 
 ---
 
